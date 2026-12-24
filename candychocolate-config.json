@@ -3,7 +3,7 @@
   "bannerEnabled": true,
   "interstitialEnabled": true,
   "rewardedEnabled": true,
-  "firstInterstitialLevel": 3,
-  "interstitialEveryLevels": 3,
+  "firstInterstitialLevel": 1,
+  "interstitialEveryLevels": 1,
   "interstitialMinGapSec": 75
 }
