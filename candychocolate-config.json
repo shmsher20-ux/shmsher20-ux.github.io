@@ -5,5 +5,5 @@
   "rewardedEnabled": true,
   "firstInterstitialLevel": 1,
   "interstitialEveryLevels": 1,
-  "interstitialMinGapSec": 75
+  "interstitialMinGapSec": 25
 }
