@@ -1,0 +1,9 @@
+{
+  "adsEnabled": true,
+  "bannerEnabled": true,
+  "interstitialEnabled": true,
+  "rewardedEnabled": true,
+  "firstInterstitialLevel": 3,
+  "interstitialEveryLevels": 3,
+  "interstitialMinGapSec": 75
+}
